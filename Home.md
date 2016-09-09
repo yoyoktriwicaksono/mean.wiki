@@ -7,4 +7,9 @@ Basic skill you must have to follow this tutorial are :
 * Web application concept
 * Javascript
 
+## Sofware requirement
+Software need to be installed are :
+* NodeJS
+* Text Editor
+
 Now, make your own coffee, sit down and relax :)
