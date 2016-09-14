@@ -10,6 +10,7 @@ Basic skill you must have to follow this tutorial are :
 ## Sofware requirement
 Software need to be installed are :
 * NodeJS
+* MongoDB
 * Text Editor
 
 Now, make your own coffee, sit down and relax :)
